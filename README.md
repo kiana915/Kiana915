@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Kiana! 👋
 
-<!--
-**kiana915/Kiana915** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student
 
-Here are some ideas to get you started:
+💻 I'm passionate about programming, technology, and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+About Me
+
+- 🌱 Currently learning Python and Artificial Intelligence.
+- 👁️ Interested in Computer Vision and Deep Learning.
+- 🧠 Exploring Image Processing and Machine Learning.
+- 🚀 Building projects and improving my programming skills.
+
+Technologies I'm Learning
+
+- Python
+- NumPy
+- OpenCV
+- Git & GitHub
+
+My Goal
+
+To become a skilled AI and Computer Vision developer and build meaningful projects.
+
+Thanks for visiting my profile! ✨
